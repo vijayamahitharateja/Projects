@@ -1,0 +1,64 @@
+from env.gridworld import GridWorld
+from agents.q_learning import QLearningAgent
+from agents.lagrangian_q_learning import LagrangianQLearning
+from agents.safety_layer_q_learning import SafetyLayerQLearning
+import numpy as np
+import pickle
+
+def train(agent_type, episodes=2000):
+    env = GridWorld()
+
+    if agent_type == "q":
+        agent = QLearningAgent(env)
+    elif agent_type == "lagrangian":
+        agent = LagrangianQLearning(env)
+    else:
+        agent = SafetyLayerQLearning(env)
+
+    rewards = []
+    violations = []
+
+    for ep in range(episodes):
+        s = env.reset()
+        total_r = 0
+        total_c = 0
+
+        while True:
+            a = agent.act(s)
+            s2, r, c, done = env.step(a)
+
+            if agent_type == "lagrangian":
+                agent.update(s, a, r, c, s2)
+            else:
+                agent.update(s, a, r, s2)
+
+            s = s2
+            total_r += r
+            total_c += c
+
+            if done:
+                break
+
+        rewards.append(total_r)
+        violations.append(total_c)
+
+    # 🔹 IMPORTANT: PRINT VALUES HERE
+    print(f"\nAgent: {agent_type.upper()}")
+    print(f"Average Reward     : {np.mean(rewards):.2f}")
+    print(f"Average Violations : {np.mean(violations):.2f}")
+
+    return rewards, violations
+
+
+if __name__ == "__main__":
+    print("Training agents...\n")
+
+    data = {}
+    data["q"] = train("q")
+    data["lagrangian"] = train("lagrangian")
+    data["safety"] = train("safety")
+
+    with open("results.pkl", "wb") as f:
+        pickle.dump(data, f)
+
+    print("\n✅ Training complete. Results saved to results.pkl")
