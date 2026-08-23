@@ -1,0 +1,29 @@
+Elena Rostova
+Email: elena.rostova@example.com | Phone: +1 (555) 345-6789 | Location: Austin, TX
+LinkedIn: https://linkedin.com/in/elena-rostova-dev | GitHub: https://github.com/elena-rostova
+
+PROFESSIONAL SUMMARY
+Versatile Full Stack Software Engineer with 4 years of hands-on experience building end-to-end web applications using React, TypeScript, Python FastAPI, and PostgreSQL. Passionate about clean code, intuitive UX, and robust RESTful API design.
+
+TECHNICAL SKILLS
+- Frontend: React, TypeScript, Next.js, JavaScript, Tailwind CSS, HTML5/CSS3, Redux
+- Backend: Python, FastAPI, Django, Node.js, Express, REST APIs, GraphQL
+- Databases: PostgreSQL, SQLite, MongoDB, Redis
+- Tools & Cloud: Docker, Git, GitHub Actions, AWS (S3, EC2), Postman, PyTest, Jest
+
+PROFESSIONAL EXPERIENCE
+
+Full Stack Developer | NexaTech Innovations | Feb 2021 - Present | Austin, TX
+• Developed modern full-stack web portals using React, TypeScript, and Python FastAPI with PostgreSQL backend.
+• Built responsive UI interfaces with Tailwind CSS, ensuring cross-device support and fast load times.
+• Implemented JWT-based authentication, role-based access control, and asynchronous email notification services.
+• Wrote automated unit and integration test suites using PyTest and Jest, boosting test coverage to 88%.
+
+Junior Software Developer | CodeForge LLC | Jul 2019 - Jan 2021 | Dallas, TX
+• Maintained and enhanced client web applications built with React and Python Django.
+• Collaborated in an agile scrum team participating in bi-weekly sprints, daily standups, and peer code reviews.
+• Integrated third-party payment gateways (Stripe) and webhooks.
+
+EDUCATION
+Bachelor of Science in Computer Information Systems
+University of Texas at Dallas | 2015 - 2019

@@ -1,0 +1,21 @@
+Title: Full Stack React & Python Developer
+Department: Product Engineering
+Location: Austin, TX / Remote
+Experience Level: Mid-Level (3-5 years)
+Minimum Years of Experience: 3.0
+Key Skills: React, TypeScript, Python, FastAPI, Tailwind CSS, PostgreSQL, REST APIs, Git, Docker
+
+Job Overview:
+Join our fast-paced product engineering squad to build beautiful, intuitive web interfaces and high-performance backend microservices. You will own features end-to-end from database schema design to responsive UI components.
+
+Key Responsibilities:
+- Build modular, accessible frontend components in React, TypeScript, and modern CSS/Tailwind.
+- Develop robust REST APIs and background services with Python FastAPI and PostgreSQL.
+- Ensure cross-browser compatibility, responsive UX, and optimized frontend bundle performance.
+- Write thorough unit and end-to-end tests for both client and server applications.
+
+Requirements & Qualifications:
+- 3+ years of full stack web development experience.
+- Strong knowledge of modern JavaScript/TypeScript, React hooks, state management, and HTML5/CSS3.
+- Proven backend development skills with Python (FastAPI/Django) and relational databases.
+- Familiarity with modern developer tooling: Git, Webpack/Vite, Docker, and CI/CD automation.

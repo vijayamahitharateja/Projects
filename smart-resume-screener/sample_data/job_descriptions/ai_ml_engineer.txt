@@ -1,0 +1,23 @@
+Title: AI / Machine Learning Engineer
+Department: Applied AI & Foundation Models
+Location: San Francisco, CA / Hybrid
+Experience Level: Mid-Senior (3-6 years)
+Minimum Years of Experience: 3.5
+Key Skills: Python, PyTorch, LLM, LangChain, Transformers, Gemini API, Vector Databases, MLOps, Docker, FastAPI
+
+Job Overview:
+We are looking for an AI/ML Engineer to build next-generation Generative AI applications, fine-tune open-weights models, and productionize retrieval-augmented generation (RAG) pipelines at scale.
+
+Key Responsibilities:
+- Develop production-grade GenAI pipelines utilizing Gemini API, Claude, and open-source models (Llama, Gemma).
+- Implement efficient semantic search, vector indexing (ChromaDB, Pinecone, pgvector), and chunking strategies.
+- Build evaluation harnesses to measure LLM latency, hallucination rate, and output fidelity.
+- Deploy low-latency inference endpoints with FastAPI, vLLM, and Docker containers.
+- Collaborate with product teams to translate business workflows into high-impact agentic architectures.
+
+Requirements & Qualifications:
+- 3+ years of experience in Machine Learning, NLP, or applied GenAI development.
+- Strong proficiency in Python, PyTorch, HuggingFace Transformers, and scientific computing packages.
+- Hands-on experience with LLM orchestration frameworks (LangChain, LlamaIndex) and prompt engineering.
+- Solid knowledge of MLOps, model quantization, API integration, and containerization.
+- Bachelor's or Master's degree in Computer Science, Data Science, Artificial Intelligence, or related quantitative field.

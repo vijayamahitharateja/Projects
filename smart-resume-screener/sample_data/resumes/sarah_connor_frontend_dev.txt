@@ -1,0 +1,29 @@
+Sarah Connor
+Email: sarah.connor.ui@example.com | Phone: +1 (555) 789-0123 | Location: Los Angeles, CA
+LinkedIn: https://linkedin.com/in/sarah-connor-ui | GitHub: https://github.com/sarahconnor-frontend
+
+PROFESSIONAL SUMMARY
+Senior Frontend Engineer with 5 years of experience building delightful, accessible, and high-performance web applications. Specialist in React, TypeScript, Next.js, Tailwind CSS, state management, and modern Web Core Vitals optimization.
+
+TECHNICAL SKILLS
+- Languages: TypeScript, JavaScript (ES6+), HTML5, CSS3, SCSS
+- Frameworks & Libraries: React, Next.js, Redux Toolkit, Zustand, Vue.js, Tailwind CSS, Styled Components
+- Testing & Tooling: Jest, React Testing Library, Cypress, Vite, Webpack, ESLint, Git, Storybook
+- Concepts: Responsive UI Design, Web Accessibility (WCAG 2.1 AA), Performance Optimization, Single Page Applications, REST API Integration
+
+PROFESSIONAL EXPERIENCE
+
+Senior Frontend Developer | Cyberdyne Interactive | Mar 2021 - Present | Los Angeles, CA
+• Led the frontend redesign of customer portal using React 18, Next.js, and Tailwind CSS, increasing user conversion by 28%.
+• Improved Google Lighthouse Core Web Vitals score from 54 to 96 by lazy-loading components and optimizing assets.
+• Built an interactive reusable design system and UI component library documented in Storybook used across 4 cross-functional teams.
+• Implemented client-side caching with TanStack Query and state management with Zustand for fluid UX.
+
+Frontend Software Engineer | TechFront Studios | Jul 2019 - Feb 2021 | San Diego, CA
+• Developed responsive SPA features for e-commerce client platforms using React, Redux, and RESTful APIs.
+• Collaborated closely with UI/UX designers to translate Figma wireframes into pixel-perfect web interfaces.
+• Integrated end-to-end testing with Cypress and automated linting/formatting in Git pre-commit hooks.
+
+EDUCATION
+Bachelor of Science in Software Engineering
+California State University, Long Beach | 2015 - 2019

@@ -1,0 +1,32 @@
+David Kim
+Email: david.kim.ai@example.com | Phone: +1 (555) 456-7890 | Location: San Francisco, CA
+LinkedIn: https://linkedin.com/in/davidkim-ml | GitHub: https://github.com/davidkim-ai
+
+PROFESSIONAL SUMMARY
+Machine Learning & AI Engineer with 4.5 years of experience developing production generative AI pipelines, LLM-based agent workflows, and deep learning models. Proficient in PyTorch, HuggingFace, Gemini API, LangChain, vector retrieval (RAG), and scalable MLOps deployments.
+
+TECHNICAL SKILLS
+- Machine Learning & AI: PyTorch, TensorFlow, HuggingFace Transformers, LangChain, LlamaIndex, Scikit-Learn, OpenCV
+- Generative AI & NLP: Gemini API, Prompt Engineering, Retrieval-Augmented Generation (RAG), Fine-Tuning, LoRA, Embeddings
+- Vector Databases & Storage: ChromaDB, Pinecone, FAISS, PostgreSQL (pgvector), Redis
+- Engineering & DevOps: Python, FastAPI, Docker, Kubernetes, MLflow, AWS SageMaker, Git, Linux
+
+PROFESSIONAL EXPERIENCE
+
+Lead AI Engineer | SynthAI Labs | Jan 2022 - Present | San Francisco, CA
+• Designed and shipped an enterprise RAG agent utilizing Gemini API and Pinecone vector store, reducing search latency by 45% and hallucination rate to < 1.5%.
+• Fine-tuned open-weights models (Gemma & Llama) for domain-specific medical classification, achieving a 94.2% F1 score.
+• Engineered a multi-agent orchestration service using FastAPI, Celery, and Docker deployed to Kubernetes.
+• Established automated LLM evaluation benchmarks (Ragas / G-Eval) tracking faithfulness, answer relevancy, and context precision.
+
+Data Scientist / ML Engineer | Apex Analytics | Jun 2019 - Dec 2021 | Sunnyvale, CA
+• Built customer churn prediction and recommendation systems using XGBoost, Scikit-Learn, and PyTorch.
+• Developed automated data ingestion and feature engineering pipelines processing 10TB+ clickstream data using Pandas and SQL.
+• Deployed real-time model inference APIs using FastAPI and Docker on AWS ECS.
+
+EDUCATION
+Master of Science in Artificial Intelligence
+Stanford University | 2017 - 2019
+
+Bachelor of Science in Computer Science & Applied Mathematics
+UC Berkeley | 2013 - 2017

@@ -1,0 +1,23 @@
+Title: Senior Backend Engineer
+Department: Core Infrastructure & Cloud Systems
+Location: Remote (US / Global)
+Experience Level: Senior (5+ years)
+Minimum Years of Experience: 5.0
+Key Skills: Python, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS, Distributed Systems, Microservices, CI/CD
+
+Job Overview:
+We are seeking an experienced Senior Backend Engineer to architect, build, and scale our high-throughput distributed microservices. You will lead technical design, optimize database performance, and drive reliability and observability across cloud infrastructure.
+
+Key Responsibilities:
+- Design, build, and maintain resilient RESTful and gRPC APIs using Python (FastAPI / Asyncio).
+- Architect data storage layers using PostgreSQL, Redis caching, and event-driven message brokers (Kafka/RabbitMQ).
+- Containerize and orchestrate microservices across AWS Kubernetes (EKS) clusters.
+- Collaborate with frontend engineers, product managers, and DevOps teams to deliver mission-critical platform features.
+- Implement robust CI/CD pipelines, automated testing, and observability (Prometheus/Grafana/OpenTelemetry).
+
+Requirements & Qualifications:
+- 5+ years of professional backend software engineering experience.
+- Deep mastery of Python (FastAPI, SQLAlchemy, asyncio) and modern SQL database design (PostgreSQL index optimization, query plans).
+- Hands-on production experience with Docker, Kubernetes, and AWS cloud primitives (EC2, S3, RDS, IAM).
+- Proven track record of designing distributed, high-concurrency systems and asynchronous job queues.
+- Strong grounding in software engineering best practices: TDD, code reviews, clean architecture, and API security.

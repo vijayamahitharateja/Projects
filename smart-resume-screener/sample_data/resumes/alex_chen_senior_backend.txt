@@ -1,0 +1,36 @@
+Alex Chen
+Email: alex.chen.dev@example.com | Phone: +1 (555) 234-8901 | Location: Seattle, WA
+LinkedIn: https://linkedin.com/in/alexchen-backend | GitHub: https://github.com/alexchen-cloud
+
+PROFESSIONAL SUMMARY
+Senior Backend Engineer with 6+ years of experience architecting distributed systems, cloud-native microservices, and high-throughput data processing pipelines. Proven track record in Python, FastAPI, PostgreSQL optimization, Kubernetes, and AWS infrastructure scaling to 50M+ daily requests.
+
+TECHNICAL SKILLS
+- Programming Languages: Python, Go, SQL, Bash
+- Frameworks & Libraries: FastAPI, SQLAlchemy, Asyncio, Celery, Pydantic, gRPC, PyTest
+- Databases & Caching: PostgreSQL, Redis, DynamoDB, Elasticsearch, Kafka
+- Cloud & DevOps: AWS (EC2, EKS, RDS, S3, Lambda), Docker, Kubernetes, Terraform, GitHub Actions, Helm
+- Concepts: Microservices, Distributed Systems, Event-Driven Architecture, API Security, Performance Tuning
+
+PROFESSIONAL EXPERIENCE
+
+Lead Backend Engineer | CloudScale Systems | Jan 2022 - Present | Seattle, WA
+• Architected a high-concurrency event ingestion service in Python FastAPI handling 15,000 requests/sec with p99 latency < 25ms.
+• Migrated monolithic data service into 8 containerized microservices managed via AWS EKS and automated Terraform modules.
+• Optimized PostgreSQL schemas and indexed partitioning, reducing database CPU utilization by 42% and query execution time by 60%.
+• Implemented Redis caching tiers and Kafka message queues for asynchronous background task orchestration.
+• Led a squad of 6 backend engineers, driving architectural design reviews, sprint planning, and automated CI/CD pipeline improvements.
+
+Senior Software Engineer | DataStream Corp | Aug 2018 - Dec 2021 | San Francisco, CA
+• Designed and developed scalable RESTful APIs in Python (FastAPI/Flask) for enterprise analytics dashboards.
+• Built automated CI/CD deployment pipelines using GitHub Actions and Docker, reducing deployment cycle times from 2 hours to 10 minutes.
+• Created real-time telemetry pipelines leveraging Redis Pub/Sub and Prometheus/Grafana alerting.
+• Conducted comprehensive code reviews, unit testing (100% core coverage with PyTest), and security vulnerability scanning.
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Washington, Seattle, WA | 2014 - 2018 | GPA: 3.85 / 4.0
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect - Associate
+- Certified Kubernetes Administrator (CKA)

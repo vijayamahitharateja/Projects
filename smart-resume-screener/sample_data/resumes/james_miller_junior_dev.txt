@@ -1,0 +1,25 @@
+James Miller
+Email: james.miller.dev@example.com | Phone: +1 (555) 901-2345 | Location: Chicago, IL
+LinkedIn: https://linkedin.com/in/james-miller-junior | GitHub: https://github.com/jamesmiller-code
+
+PROFESSIONAL SUMMARY
+Motivated Junior Software Developer with 1 year of professional experience and recent computer science graduate. Solid foundation in Python, HTML/CSS, basic JavaScript, and Git. Eager to learn and contribute to backend development teams.
+
+TECHNICAL SKILLS
+- Programming: Python, JavaScript, HTML, CSS, Basic C++
+- Frameworks: Flask, Basic React, Bootstrap
+- Tools & Databases: SQLite, Git, GitHub, VS Code, Linux
+
+EXPERIENCE
+
+Junior Developer Intern | TechStart Solutions | Jun 2023 - Present | Chicago, IL
+• Assisted senior developers in bug fixing and minor feature updates for internal Flask web apps.
+• Created automated data scraping scripts using Python BeautifulSoup and Requests.
+• Participated in daily standups and wrote unit tests for utility functions.
+
+Student Lab Assistant | University Computer Lab | Sep 2021 - May 2023 | Chicago, IL
+• Assisted introductory computer science students with Python programming assignments and debugging.
+
+EDUCATION
+Bachelor of Science in Computer Science
+DePaul University, Chicago, IL | 2019 - 2023 | GPA: 3.4 / 4.0
